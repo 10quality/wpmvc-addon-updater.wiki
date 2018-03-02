@@ -3,7 +3,7 @@ Updater will handle / download **ZIP** files and will `unzip` them either on the
 **NOTE:** Updater will not handle your project's version checking, neither will connect to an API to verify available downloads. You must implement this by your own.
 
 ## Updater button
-To create and updater button, you must your [Main Class](https://www.wordpress-mvc.com/v1/main-class/) method `addon_updater_button()`, like:
+To create and updater button, use your [Main Class](https://www.wordpress-mvc.com/v1/main-class/) method `addon_updater_button()`, like:
 
 ```php
 /**
