@@ -1,4 +1,4 @@
-Updater will handle download **ZIP** files and will `unzip` them either on the _themes_ or _plugins_ Wordpress folders.
+Updater will handle / download **ZIP** files and will `unzip` them either on the _themes_ or _plugins_ Wordpress folders.
 
 **NOTE:** Updater will not handle your project's version checking, neither will connect to an API to verify available downloads. You must implement this bu your own.
 
