@@ -1,6 +1,6 @@
 Updater will handle / download **ZIP** files and will `unzip` them either on the _themes_ or _plugins_ Wordpress folders.
 
-**NOTE:** Updater will not handle your project's version checking, neither will connect to an API to verify available downloads. You must implement this bu your own.
+**NOTE:** Updater will not handle your project's version checking, neither will connect to an API to verify available downloads. You must implement this by your own.
 
 ## Updater button
 To create and updater button, you must your [Main Class](https://www.wordpress-mvc.com/v1/main-class/) method `addon_updater_button()`, like:
