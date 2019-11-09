@@ -1,9 +1,11 @@
-Available hooks:
+------------------
 
-## action:wpmvc_{REFERENCE}_updated
-
-Called when a plugin / theme has been updated.
-```php
-add_action( 'wpmvc_'.$ref.'_updated', 'my_action' );
 ```
-Replace `$ref` with the namespace (in lowercase) for plugins or the word **theme** for themes.
+DEPRECATED
+```
+
+[PLEASE READ THE USAGE ARTICLE](https://github.com/10quality/wpmvc-addon-updater/wiki/Usage).
+
+------------------
+
+Check the revisions of version 1 documentation.
